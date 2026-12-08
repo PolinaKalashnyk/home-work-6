@@ -1,9 +1,3 @@
-/**
-Напишіть код, який виведе середнє значення всіх зарплат в об'єкті salaries.
-Код має працювати з різною кількістю зарплат в об'єкті.
-Можна використовувати об'єкти нижче для тестування.
- */
-
 var salaries1 = {
   John: 100,
   Bill: 300,
@@ -17,3 +11,18 @@ var salaries2 = {
   Steve: 400,
   Bill: 50,
 };
+
+function getAverage(salaries) {
+  var sum = 0;
+  var count = 0;
+
+  for (var key in salaries) {
+    sum += salaries[key];
+    count++;
+  }
+
+  return sum / count;
+}
+
+console.log(getAverage(salaries1));
+console.log(getAverage(salaries2));
